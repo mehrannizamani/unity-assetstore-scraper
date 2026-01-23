@@ -25,4 +25,4 @@ It was developed based on real Upwork job requirements and demonstrates large-sc
 1. Install required packages
 2. Run the script:
    ```bash
-   python unity_scraper.py
+   python main.py
